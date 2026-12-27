@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>AgentCAD</name>
+  <description>An AI assistant in a panel inside FreeCAD. It reads, sees and changes the open document, using Claude through your own Anthropic or OpenRouter API key. Linux only.</description>
+  <version>0.1.0</version>
+  <date>2026-12-27</date>
+  <maintainer email="christian@dkmaker.xyz">Christian Pedersen</maintainer>
+  <license file="LICENSE">MIT</license>
+  <url type="repository" branch="release">https://github.com/dkmaker/agentcad</url>
+  <url type="bugtracker">https://github.com/dkmaker/agentcad/issues</url>
+  <url type="readme">https://github.com/dkmaker/agentcad/blob/release/README.md</url>
+  <icon>icon.svg</icon>
+  <freecadmin>26.3.0</freecadmin>
+  <!-- AgentCAD adds a panel, not a workbench. FreeCAD runs InitGui.py for it all the same. -->
+  <content>
+    <other>
+      <name>AgentCAD</name>
+      <subdirectory>./</subdirectory>
+    </other>
+  </content>
+</package>
