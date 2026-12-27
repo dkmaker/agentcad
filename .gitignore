@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+dist/
+*.log
+.env
+.env.*
+.DS_Store
+
+# Build output
+addon/AgentCAD/runtime/
+addon/AgentCAD/web/
