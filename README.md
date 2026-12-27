@@ -25,11 +25,11 @@ AgentCAD checks for these when it starts and tells you what is missing.
 
 1. In FreeCAD, open **Edit → Preferences → Addon Manager**.
 2. Under **Custom repositories**, add `https://github.com/dkmaker/agentcad` with branch `release`.
-3. Open **Tools → Addon Manager**, find **agentcad** and install it.
+3. Open **Tools → Addon Manager**, find **AgentCAD** and install it.
 4. Restart FreeCAD and choose **View → AgentCAD**.
 5. Enter your API key in the panel.
 
-New versions show up as updates in the Addon Manager.
+New versions show up as updates in the Addon Manager. Restart FreeCAD after an update.
 
 **Without the Addon Manager:** download the zip from [Releases](https://github.com/dkmaker/agentcad/releases), unpack it into FreeCAD's `Mod` folder, for example `~/.local/share/FreeCAD/v26-3/Mod/`, and restart FreeCAD.
 
